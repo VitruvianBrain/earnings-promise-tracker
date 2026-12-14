@@ -1,0 +1,19 @@
+{
+  "name": "earnings-promise-tracker",
+  "version": "0.2.0",
+  "description": "Compare what Indian-listed management promised on earnings calls with what they later delivered \u2014 source transcripts only.",
+  "author": {
+    "name": "Abhilash Rathod"
+  },
+  "homepage": "https://github.com/VitruvianBrain/earnings-promise-tracker#readme",
+  "repository": "https://github.com/VitruvianBrain/earnings-promise-tracker",
+  "license": "MIT",
+  "keywords": [
+    "india",
+    "markets",
+    "sebi",
+    "skills",
+    "compliance",
+    "earnings-promise-tracker"
+  ]
+}
