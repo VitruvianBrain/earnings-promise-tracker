@@ -12,6 +12,33 @@ Generic chat invents numbers, buries red flags, and drifts into soft advice. Thi
 
 ---
 
+## About
+
+**Earnings Promise Tracker** is an [Agent Skill](https://github.com/vercel-labs/skills) that builds a **promise-versus-delivery** scorecard from Indian listed-company **earnings call transcripts** (and related investor presentations you attach).
+
+### Problem it solves
+Models casually “remember” what management said last year, or invent guidance. This skill forces every promise and every later outcome back onto the attached transcripts, with clear marks for kept / missed / unclear.
+
+### What this repo is
+- One runnable skill: [`skills/earnings-promise-tracker/SKILL.md`](./skills/earnings-promise-tracker/SKILL.md)
+- Procedure: source transcripts only → extract measurable promises → match later calls/results language → scorecard with citations → **no investment verdict**
+- Worked example (multi-call chain) under [`examples/`](./examples/)
+- Shared Market Skills rules in [`shared/`](./shared/)
+
+### Who it is for
+Readers who track management credibility over time for learning or personal diligence. Educational only. Author is not a SEBI-registered RA or IA. Personal project — not related to any employer.
+
+### What you should attach
+Official transcript PDFs or text (and presentations if used). Prefer a sequence of calls, not a single quarter in isolation.
+
+### Install
+```bash
+npx skills add VitruvianBrain/earnings-promise-tracker
+```
+Then restart the agent, attach the transcripts, and run `/earnings-promise-tracker`.
+
+Part of the **Market Skills** set (six separate repos, same standard). See sibling links below.
+
 ## What you give / what you get
 
 | Give it | You get |
